@@ -6,3 +6,4 @@ Links:
 - https://www.google.com/covid19/mobility/
 - https://data.humdata.org/organization/facebook?groups=gbr&q=&ext_page_size=25
 - https://www.bbc.co.uk/news/technology-52138076
+- Data on population statistics (age etc) on city level I think: https://www.census.gov/data.html
