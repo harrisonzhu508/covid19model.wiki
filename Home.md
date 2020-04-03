@@ -5,3 +5,4 @@ Links:
 - https://github.com/CSSEGISandData/COVID-19
 - https://www.google.com/covid19/mobility/
 - https://data.humdata.org/organization/facebook?groups=gbr&q=&ext_page_size=25
+- https://www.bbc.co.uk/news/technology-52138076
