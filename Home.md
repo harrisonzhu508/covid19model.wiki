@@ -2,7 +2,7 @@ Welcome to the covid19model wiki!
 
 Links:
 
-- https://github.com/CSSEGISandData/COVID-19
+- Time series death in US (state level) https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_US.csv
 - https://www.google.com/covid19/mobility/
 - https://data.humdata.org/organization/facebook?groups=gbr&q=&ext_page_size=25
 - https://www.bbc.co.uk/news/technology-52138076
