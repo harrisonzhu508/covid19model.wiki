@@ -7,4 +7,4 @@ Links:
 - https://data.humdata.org/organization/facebook?groups=gbr&q=&ext_page_size=25
 - https://www.bbc.co.uk/news/technology-52138076
 - Data on population statistics (age etc) on city level I think: https://www.census.gov/data.html
-- not so super useful: US level data on the number of labs actually testing for covid19 https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/testing-in-us.html
+- Number of tests on US state level: https://covidtracking.com/data or also https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vRwAqp96T9sYYq2-i7Tj0pvTf6XVHjDSMIKBdZHXiCGGdNC0ypEU9NbngS8mxea55JuCFuua1MUeOj5/pubhtml#
