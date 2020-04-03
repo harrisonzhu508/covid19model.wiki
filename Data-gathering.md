@@ -1,6 +1,9 @@
 ## Deaths
 
 - Time series death in US (state level) https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_deaths_US.csv
+- Time series death in the UK (county level) https://fingertips.phe.org.uk/documents/Historic%20COVID-19%20Dashboard%20Data.xlsx since 
+- Time series death in Italy https://github.com/pcm-dpc/COVID-19
+- Belgium time series https://epistat.wiv-isp.be/covid/, GeoJSON and csv provided.
 
 ## Mobility
 
