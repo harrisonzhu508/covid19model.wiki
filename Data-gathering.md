@@ -8,6 +8,9 @@
 ## Mobility
 
 - https://www.google.com/covid19/mobility/
+  - Contacts at Google?
+  - Haven't found any csv files for the Google data. 
+But do you think we could also use a digitizer e.g. http://markummitchell.github.io/engauge-digitizer/?
 - https://data.humdata.org/organization/facebook?groups=gbr&q=&ext_page_size=25
 - Mobility data for Italy: https://data.humdata.org/dataset/covid-19-mobility-italy
 
