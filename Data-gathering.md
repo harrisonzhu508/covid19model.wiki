@@ -15,6 +15,7 @@
 
 - https://www.bbc.co.uk/news/technology-52138076
 - Government measures: https://www.acaps.org/covid19-government-measures-dataset
+- http://open-source-covid-19.weileizeng.com/
 
 ## Population
 
