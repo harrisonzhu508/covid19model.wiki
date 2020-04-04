@@ -27,3 +27,6 @@ But do you think we could also use a digitizer e.g. http://markummitchell.github
 ## Medical
 
 - Number of tests/hospitalized/on ventilators on US state level: https://covidtracking.com/data or also https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vRwAqp96T9sYYq2-i7Tj0pvTf6XVHjDSMIKBdZHXiCGGdNC0ypEU9NbngS8mxea55JuCFuua1MUeOj5/pubhtml#
+
+## Geojson
+- Italy: https://github.com/openpolis/geojson-italy
